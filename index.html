@@ -1,0 +1,2502 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>
+      Kepemimpinan dalam Organisasi — Diklat Makrab UKM Pengembangan Komputer
+      2026
+    </title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css"
+    />
+    <link rel="stylesheet" href="assets/css/custom.css" />
+  </head>
+  <body>
+    <!-- Navigation HUD -->
+    <div id="nav-breadcrumb" class="nav-breadcrumb" aria-live="polite"></div>
+    <div
+      id="nav-dots"
+      class="nav-dots"
+      aria-label="Navigasi langkah dalam bagian"
+    ></div>
+    <div id="nav-hint" class="nav-hint" aria-hidden="true"></div>
+    <div id="skip-topic-hint" class="skip-topic-hint" aria-hidden="true">
+      → Lewati topik ini
+    </div>
+    <div id="nav-controls" class="nav-controls" aria-label="Kontrol navigasi">
+      <button
+        type="button"
+        id="ctrl-prev"
+        class="nav-ctrl-btn"
+        aria-label="Kembali"
+        title="Kembali (↑ / PageUp)"
+      >
+        <svg
+          viewBox="0 0 24 24"
+          width="18"
+          height="18"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+      </button>
+      <button
+        type="button"
+        id="ctrl-next"
+        class="nav-ctrl-btn"
+        aria-label="Lanjut"
+        title="Lanjut (Spasi / ↓)"
+      >
+        <svg
+          viewBox="0 0 24 24"
+          width="18"
+          height="18"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </button>
+    </div>
+    <div
+      id="hud-toast"
+      class="hud-toast"
+      role="status"
+      aria-live="polite"
+    ></div>
+
+    <!-- Easter Egg Modal (Tekan E) — Meme 4 -->
+    <div
+      id="easter-egg-modal"
+      class="easter-egg-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Catatan Tambahan"
+    >
+      <div class="easter-egg-card">
+        <div class="formal-pill">CATATAN TAMBAHAN • TEKAN E ATAU ESC</div>
+        <h3>Panitia Pukul 02.00 WIB</h3>
+        <img
+          src="assets/memes/10-easter-egg-2am.svg"
+          alt="Ilustrasi panitia bekerja larut malam"
+        />
+        <p class="meme-caption">
+          Panitia yang masih merevisi susunan acara pada pukul 02.00 WIB sering
+          lupa menerapkan prinsip mengutamakan kesehatan tim bagi dirinya
+          sendiri.
+        </p>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <div class="slides">
+        <!-- 1. COVER (1 slide) -->
+        <section
+          id="slide-cover"
+          data-stack="Pembuka"
+          data-transition="slide"
+          data-background-color="#FFFFFF"
+        >
+          <div class="cover-eyebrow">
+            Diklat Makrab UKM Pengembangan Komputer 2026
+          </div>
+          <div class="cover-main">
+            <h1 class="display-xl cover-title">
+              <span class="word-stagger" style="transition-delay: 0.05s"
+                >Kepemimpinan</span
+              ><br />
+              <span class="word-stagger" style="transition-delay: 0.16s"
+                >dalam</span
+              >
+              <span class="word-stagger" style="transition-delay: 0.27s"
+                >Organisasi</span
+              >
+            </h1>
+            <svg
+              class="cover-underline"
+              viewBox="0 0 340 12"
+              aria-hidden="true"
+            >
+              <path d="M2 8 Q 170 2 338 7"></path>
+            </svg>
+            <p class="muted cover-sub">Konsep, Praktik, dan Penerapannya</p>
+          </div>
+          <div class="cover-footer">
+            <span>7 Topik Inti</span>
+            <span>•</span>
+            <span>Studi Kasus</span>
+            <span>•</span>
+            <span>Evaluasi Pemahaman</span>
+          </div>
+          <div class="giant-num">01</div>
+          <aside class="notes">
+            [Menit 0-2] Buka sesi dengan salam dan suasana hangat. Sampaikan
+            bahwa hari ini kita akan mempelajari konsep kepemimpinan secara
+            runtut, dari definisi hingga penerapannya di organisasi mahasiswa.
+          </aside>
+        </section>
+
+        <!-- 2. PERKENALAN: Perkenalan Pemateri -->
+        <section
+          id="slide-intro"
+          data-stack="Perkenalan"
+          data-transition="slide"
+          data-background-color="#FFFFFF"
+        >
+          <div class="intro-grid">
+            <div class="intro-frame">
+              <div class="intro-photo-wrap">
+                <img
+                  src="assets/memes/profile.jpeg"
+                  alt="Foto Akhmad Ikbal Khoir"
+                  class="intro-photo"
+                />
+              </div>
+            </div>
+            <div>
+              <div class="intro-label">Pemateri:</div>
+              <h2 style="margin-bottom: 4px">Akhmad Ikbal Khoir</h2>
+              <p class="intro-role">Ex-Lead UKM Pengembangan Komputer</p>
+              <hr class="intro-divider" />
+              <div class="intro-meta">
+                <div class="intro-meta-row">
+                  <span class="intro-meta-key">Angkatan</span>
+                  <span>2025/2026</span>
+                </div>
+              </div>
+              <p class="intro-bio">
+                Fifth-semester Information Systems student who is still learning the ropes in web and mobile development. Along the way, I have joined a few tech competitions, taught coding sessions, and had the chance to lead UKM Pengembangan Komputer for the 2025/2026 term. I'm glad to be here today to share stories about leadership and teamwork.
+              </p>
+            </div>
+          </div>
+          <aside class="notes">
+            [Menit 2-5] Perkenalkan diri secara ringkas dan sopan. Ceritakan
+            satu pengalaman kepemimpinan yang relevan bagi peserta baru.
+          </aside>
+        </section>
+
+        <!-- 3. PENGANTAR: Tujuan dan Alur Sesi ↓ Kesepakatan ↓ Pertanyaan Pembuka -->
+        <section data-stack="Pengantar" data-transition="slide">
+          <section data-transition="fade" data-background-color="#FFFFFF">
+            <h2>Tujuan dan Alur Sesi</h2>
+            <div class="split-even">
+              <div>
+                <div class="formal-pill">Tujuan Pembelajaran</div>
+                <ul class="raw-list" style="font-size: 0.82em; margin-top: 8px">
+                  <li>
+                    Memahami arti kepemimpinan, wewenang, dan pengaruh dalam
+                    organisasi.
+                  </li>
+                  <li>
+                    Mengenali peran tim, tahap perkembangan, delegasi, serta
+                    cara menyelesaikan konflik.
+                  </li>
+                  <li>
+                    Menerapkan prinsip kepemimpinan yang menjaga rasa aman dan
+                    kekompakan tim.
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <div class="formal-pill">Urutan Tujuh Topik</div>
+                <ol class="timeline-list">
+                  <li>
+                    <strong>T1.</strong> Kepemimpinan, Wewenang, dan Pengaruh
+                  </li>
+                  <li>
+                    <strong>T2.</strong> Kepemimpinan Menurut Ki Hajar Dewantara
+                  </li>
+                  <li><strong>T3.</strong> Peran dalam Tim</li>
+                  <li><strong>T4.</strong> Tahap Perkembangan Tim</li>
+                  <li><strong>T5.</strong> Pengertian dan Prinsip Delegasi</li>
+                  <li><strong>T6.</strong> Penyelesaian Konflik</li>
+                  <li>
+                    <strong>T7.</strong> Pemimpin yang Mengutamakan Timnya
+                  </li>
+                </ol>
+              </div>
+            </div>
+            <aside class="notes">
+              [Menit 8-10] Jelaskan tiga tujuan belajar dan gambaran alur tujuh
+              topik yang akan dibahas secara berurutan dari pengertian, contoh
+              nyata, hingga analogi.
+            </aside>
+          </section>
+
+          <section data-transition="fade" data-background-color="#FFFFFF">
+            <h2>Kesepakatan Selama Sesi</h2>
+            <ul class="raw-list" style="margin-top: 26px">
+              <li>
+                Peserta dipersilakan menyampaikan pendapat atau bertanya kapan
+                saja selama sesi berlangsung.
+              </li>
+              <li>
+                Kesalahan dalam menjawab dianggap sebagai bagian wajar dari
+                proses belajar bersama.
+              </li>
+              <li>
+                Gawai boleh digunakan untuk mencatat materi atau mencari
+                referensi yang relevan.
+              </li>
+            </ul>
+            <aside class="notes">
+              [Menit 10-11] Sampaikan kesepakatan kelas agar peserta merasa
+              nyaman untuk berpartisipasi aktif.
+            </aside>
+          </section>
+
+          <section
+            id="slide-hand-raise"
+            class="center-slide"
+            data-transition="fade"
+            data-background-color="#FFFFFF"
+          >
+            <h2
+              class="display-xl"
+              style="
+                margin-top: 24px;
+                max-width: 960px;
+                margin-left: auto;
+                margin-right: auto;
+              "
+            >
+              "Pernahkah kalian berada dalam kelompok yang hampir seluruh
+              pekerjaannya dikerjakan satu orang?"
+            </h2>
+            <p class="muted" style="font-size: 0.86em; margin-top: 14px">
+              Silakan angkat tangan bagi yang pernah mengalaminya.
+            </p>
+            <div class="hand-counter">
+              <button
+                type="button"
+                id="hand-minus"
+                class="w-btn"
+                aria-label="Kurangi hitungan"
+              >
+                -
+              </button>
+              <div>
+                <div id="hand-count" class="hand-count-num">0</div>
+                <div class="hand-bar-wrap">
+                  <div id="hand-bar" class="hand-bar-fill"></div>
+                </div>
+              </div>
+              <button
+                type="button"
+                id="hand-plus"
+                class="w-btn"
+                aria-label="Tambah hitungan"
+              >
+                +
+              </button>
+            </div>
+            <div class="giant-num">?</div>
+            <aside class="notes">
+              [Menit 11-13] Hitung peserta yang angkat tangan. Lalu katakan:
+              "Coba ingat perasaan waktu jadi 'satu orang itu', capek, kan?
+              Materi hari ini ada supaya di kepanitiaan nanti, tidak ada lagi
+              cerita seperti itu. Kita mulai dari pengertian dasarnya dulu."
+            </aside>
+          </section>
+        </section>
+
+        <!-- 4. TOPIK 1: Pengertian ↓ Contoh ↓ Analogi -->
+        <section
+          data-stack="Topik 1 dari 7 • Kepemimpinan, Wewenang, dan Pengaruh"
+          data-topic="true"
+          data-transition="slide"
+        >
+          <section
+            data-topic="t1"
+            data-step="pengertian"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge pengertian">PENGERTIAN</div>
+            <div class="bridge-line">
+              <span class="bridge-label">Dari sebelumnya:</span> Tadi banyak
+              yang angkat tangan soal kerja kelompok yang timpang. Sebelum
+              menyalahkan siapa-siapa, kita luruskan dulu: sebenarnya apa
+              bedanya punya jabatan dan benar-benar memimpin?
+            </div>
+            <h2 data-id="t1-title">
+              Pengertian Kepemimpinan, Wewenang, dan Pengaruh
+            </h2>
+            <div data-id="t1-card" class="concept-card">
+              <strong>Kepemimpinan</strong> adalah proses seseorang memengaruhi
+              sekelompok orang untuk mencapai tujuan bersama, melalui tiga
+              unsur: <strong>pengaruh</strong>, <strong>kelompok</strong>, dan
+              <strong>tujuan bersama</strong>.
+            </div>
+            <div class="key-chips-row">
+              <span data-id="t1-k1" class="key-chip"
+                >Wewenang: hak resmi karena jabatan tertentu</span
+              >
+              <span data-id="t1-k2" class="key-chip"
+                >Pengaruh: membuat orang bergerak karena percaya dan
+                sepakat</span
+              >
+            </div>
+            <div class="source-line">
+              Sumber: Northouse (2021); French &amp; Raven (1959).
+            </div>
+            <aside class="notes">
+              [Menit 13-16] Bacakan kalimat penghubung: "Sebelum membahas cara
+              memimpin, kita sepakati dulu apa arti memimpin." Tekankan beda
+              wewenang dan pengaruh.
+            </aside>
+          </section>
+
+          <section
+            data-topic="t1"
+            data-step="contoh"
+            data-visibility="hidden"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge contoh">CONTOH</div>
+            <h2 data-id="t1-title" class="topic-title-compact">
+              Pengertian Kepemimpinan, Wewenang, dan Pengaruh
+            </h2>
+            <div data-id="t1-card" class="concept-ribbon">
+              <strong>Kepemimpinan:</strong> proses memengaruhi kelompok untuk
+              mencapai tujuan bersama.
+            </div>
+            <div class="example-box">
+              <strong>Pandawara Group (2022–sekarang):</strong> Lima pemuda asal Bandung ini tidak memegang jabatan pemerintahan maupun wewenang resmi apa pun. Namun, dengan turun langsung membersihkan selokan dan sungai yang penuh sampah, keteladanan mereka mampu menggerakkan ribuan warga dan relawan di berbagai daerah untuk ikut turun tangan.
+            </div>
+            <div class="apply-line">
+              <strong>Penerapan di organisasi mahasiswa:</strong> Anggota baru
+              tetap dapat menggerakkan diskusi divisi tanpa harus menunggu
+              diangkat menjadi ketua.
+            </div>
+            <div class="source-line">
+              Sumber: Dokumentasi aksi sosial Pandawara Group (2022–sekarang).
+            </div>
+            <aside class="notes">
+              [Menit 16-18] Jelaskan contoh Pandawara Group sebagai bukti nyata bahwa pengaruh dan keteladanan dapat menggerakkan ribuan orang meski tanpa jabatan resmi.
+            </aside>
+          </section>
+
+          <section
+            id="slide-t1-analogi"
+            data-topic="t1"
+            data-step="analogi"
+            data-visibility="hidden"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge analogi">ANALOGI</div>
+            <h2 data-id="t1-title" class="topic-title-compact">
+              Pengertian Kepemimpinan, Wewenang, dan Pengaruh
+            </h2>
+            <table class="analogy-map">
+              <thead class="fragment fade-right" data-fragment-index="0">
+                <tr>
+                  <th>Dalam analogi (Grup WhatsApp)</th>
+                  <th class="analogy-arrow"></th>
+                  <th>Dalam konsep</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="fragment fade-right" data-fragment-index="0">
+                  <td>
+                    Admin grup yang dapat mengubah nama grup atau mengeluarkan
+                    anggota.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t1-k1" class="key-chip in-table"
+                      >Wewenang: hak formal karena jabatan</span
+                    >
+                  </td>
+                </tr>
+                <tr class="fragment fade-right" data-fragment-index="1">
+                  <td>
+                    Anggota yang memicu diskusi aktif hingga orang lain ikut
+                    merespons.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t1-k2" class="key-chip in-table"
+                      >Pengaruh: menggerakkan tanpa hak formal</span
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="t1-stage fragment fade-up" data-fragment-index="2">
+              <div class="t1-arena">
+                <div
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                  "
+                >
+                  <button type="button" id="t1-btn-admin" class="w-btn">
+                    Klik: Admin
+                  </button>
+                  <span id="t1-admin-rights" class="t1-rights"
+                    >Ubah nama grup • Keluarkan anggota</span
+                  >
+                </div>
+                <svg
+                  id="t1-svg-admin"
+                  class="t1-svg"
+                  viewBox="0 0 260 110"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="115"
+                    y="40"
+                    width="30"
+                    height="30"
+                    fill="#111827"
+                  ></rect>
+                  <circle
+                    class="t1-dot"
+                    cx="45"
+                    cy="25"
+                    r="7"
+                    fill="#475569"
+                  ></circle>
+                  <circle
+                    class="t1-dot"
+                    cx="215"
+                    cy="25"
+                    r="7"
+                    fill="#475569"
+                  ></circle>
+                  <circle
+                    class="t1-dot"
+                    cx="35"
+                    cy="55"
+                    r="7"
+                    fill="#475569"
+                  ></circle>
+                  <circle
+                    class="t1-dot"
+                    cx="225"
+                    cy="55"
+                    r="7"
+                    fill="#475569"
+                  ></circle>
+                  <circle
+                    class="t1-dot"
+                    cx="55"
+                    cy="90"
+                    r="7"
+                    fill="#475569"
+                  ></circle>
+                  <circle
+                    class="t1-dot"
+                    cx="205"
+                    cy="90"
+                    r="7"
+                    fill="#475569"
+                  ></circle>
+                </svg>
+              </div>
+              <div class="t1-arena">
+                <div
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                  "
+                >
+                  <button type="button" id="t1-btn-mover" class="w-btn">
+                    Klik: Penggerak
+                  </button>
+                  <span id="t1-mover-msg" class="t1-rights"
+                    >Anggota mendekat dan bergerak bersama</span
+                  >
+                </div>
+                <svg
+                  id="t1-svg-mover"
+                  class="t1-svg"
+                  viewBox="0 0 260 110"
+                  aria-hidden="true"
+                >
+                  <circle cx="130" cy="55" r="16" fill="#16A34A"></circle>
+                  <circle
+                    class="t1-dot"
+                    data-dx="45"
+                    data-dy="16"
+                    cx="45"
+                    cy="25"
+                    r="7"
+                    fill="#111827"
+                  ></circle>
+                  <circle
+                    class="t1-dot"
+                    data-dx="-45"
+                    data-dy="16"
+                    cx="215"
+                    cy="25"
+                    r="7"
+                    fill="#111827"
+                  ></circle>
+                  <circle
+                    class="t1-dot"
+                    data-dx="52"
+                    data-dy="0"
+                    cx="35"
+                    cy="55"
+                    r="7"
+                    fill="#111827"
+                  ></circle>
+                  <circle
+                    class="t1-dot"
+                    data-dx="-52"
+                    data-dy="0"
+                    cx="225"
+                    cy="55"
+                    r="7"
+                    fill="#111827"
+                  ></circle>
+                  <circle
+                    class="t1-dot"
+                    data-dx="40"
+                    data-dy="-18"
+                    cx="55"
+                    cy="90"
+                    r="7"
+                    fill="#111827"
+                  ></circle>
+                  <circle
+                    class="t1-dot"
+                    data-dx="-40"
+                    data-dy="-18"
+                    cx="205"
+                    cy="90"
+                    r="7"
+                    fill="#111827"
+                  ></circle>
+                </svg>
+              </div>
+            </div>
+            <p
+              class="fragment fade-up analogy-conclusion"
+              data-fragment-index="3"
+              style="margin-top: 8px"
+            >
+              Jabatan cuma memberi hak untuk menyuruh; pengaruh yang bikin orang
+              mau ikut bergerak.
+            </p>
+            <aside class="notes">
+              [Menit 18-20] Klik Admin dulu: "Nah, ini haknya banyak, tapi tidak
+              ada yang gerak." Baru klik Penggerak: "Kalau yang ini tidak punya
+              label admin, tapi sekali nge-chat, semua merespons." Lanjut ke T2
+              dengan bertanya: "Terus, pengaruh seperti apa yang sehat? Kita cek
+              konsep Ki Hajar Dewantara."
+            </aside>
+          </section>
+        </section>
+
+        <!-- 5. TOPIK 2: Pengertian ↓ Contoh ↓ Analogi -->
+        <section
+          data-stack="Topik 2 dari 7 • Kepemimpinan Ki Hajar Dewantara"
+          data-topic="true"
+          data-transition="slide"
+        >
+          <section
+            data-topic="t2"
+            data-step="pengertian"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge pengertian">PENGERTIAN</div>
+            <div class="bridge-line">
+              <span class="bridge-label">Dari sebelumnya:</span> Kalau memimpin
+              itu soal pengaruh, berarti kita tidak harus selalu teriak di
+              depan, ya? Ki Hajar Dewantara sudah merumuskan tiga posisi yang
+              pas.
+            </div>
+            <h2 data-id="t2-title">Kepemimpinan Menurut Ki Hajar Dewantara</h2>
+            <div data-id="t2-card" class="concept-card">
+              Tiga posisi kepemimpinan yang dijalankan sesuai kebutuhan situasi
+              tim:
+            </div>
+            <div class="key-chips-row">
+              <span data-id="t2-k1" class="key-chip"
+                >Ing ngarsa sung tuladha: di depan memberi teladan</span
+              >
+              <span data-id="t2-k2" class="key-chip"
+                >Ing madya mangun karsa: di tengah membangun semangat</span
+              >
+              <span data-id="t2-k3" class="key-chip"
+                >Tut wuri handayani: di belakang memberi dorongan dan
+                ruang</span
+              >
+            </div>
+            <div class="source-line">Sumber: Dewantara (1977).</div>
+            <aside class="notes">
+              [Menit 20-23] Bacakan kalimat penghubung. Tegaskan bahwa
+              kepemimpinan tidak hanya berarti berdiri di barisan paling depan.
+            </aside>
+          </section>
+
+          <section
+            data-topic="t2"
+            data-step="contoh"
+            data-visibility="hidden"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge contoh">CONTOH</div>
+            <h2 data-id="t2-title" class="topic-title-compact">
+              Kepemimpinan Menurut Ki Hajar Dewantara
+            </h2>
+            <div data-id="t2-card" class="concept-ribbon">
+              Tiga posisi Ki Hajar Dewantara: di depan memberi teladan, di
+              tengah membangun semangat, di belakang memberi dorongan.
+            </div>
+            <div class="example-box">
+              <strong>Guru di ruang kelas:</strong> Pada awal pelajaran, guru
+              mencontohkan cara membaca yang baik di depan kelas. Saat kerja
+              kelompok berlangsung, guru berkeliling mendampingi diskusi. Ketika
+              siswa presentasi, guru duduk di belakang memberi ruang agar siswa
+              tampil mandiri.
+            </div>
+            <div class="apply-line">
+              <strong>Penerapan di organisasi mahasiswa:</strong> Pengurus
+              memberi contoh disiplin waktu, aktif menghidupkan rapat saat lesu,
+              lalu memberi ruang staf mengambil keputusan teknis.
+            </div>
+            <div class="source-line">Ilustrasi</div>
+            <aside class="notes">
+              [Menit 23-25] Gunakan ilustrasi guru di kelas untuk menunjukkan
+              bagaimana ketiga posisi tersebut bergantian dipakai sesuai
+              kebutuhan.
+            </aside>
+          </section>
+
+          <section
+            id="slide-t2-analogi"
+            data-topic="t2"
+            data-step="analogi"
+            data-visibility="hidden"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge analogi">ANALOGI</div>
+            <h2 data-id="t2-title" class="topic-title-compact">
+              Kepemimpinan Menurut Ki Hajar Dewantara
+            </h2>
+            <table class="analogy-map">
+              <thead class="fragment fade-right" data-fragment-index="0">
+                <tr>
+                  <th>Dalam analogi (Formasi Touring)</th>
+                  <th class="analogy-arrow"></th>
+                  <th>Dalam konsep</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr
+                  class="fragment fade-right"
+                  data-t2-pos="depan"
+                  data-fragment-index="0"
+                >
+                  <td>
+                    <em>Road captain</em> di depan membuka jalur dan mengatur
+                    kecepatan.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t2-k1" class="key-chip in-table"
+                      >Ing ngarsa sung tuladha</span
+                    >
+                  </td>
+                </tr>
+                <tr
+                  class="fragment fade-right"
+                  data-t2-pos="tengah"
+                  data-fragment-index="1"
+                >
+                  <td>
+                    Pengendara tengah menjaga ritme barisan agar tidak terputus.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t2-k2" class="key-chip in-table"
+                      >Ing madya mangun karsa</span
+                    >
+                  </td>
+                </tr>
+                <tr
+                  class="fragment fade-right"
+                  data-t2-pos="belakang"
+                  data-fragment-index="2"
+                >
+                  <td>
+                    <em>Sweeper</em> di belakang memastikan tidak ada rekan
+                    tertinggal.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t2-k3" class="key-chip in-table"
+                      >Tut wuri handayani</span
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="t2-road-wrap fragment fade-up" data-fragment-index="3">
+              <svg
+                viewBox="0 0 600 66"
+                style="width: 100%; height: 56px"
+                aria-label="Diagram posisi rombongan"
+              >
+                <path
+                  d="M 20 46 Q 180 12 310 38 T 580 26"
+                  fill="none"
+                  stroke="#111827"
+                  stroke-width="4"
+                  stroke-dasharray="8 6"
+                  opacity="0.35"
+                ></path>
+                <circle
+                  id="t2-dot-belakang"
+                  class="t2-dot"
+                  cx="120"
+                  cy="30"
+                  r="11"
+                  fill="#4B5563"
+                  data-pos="belakang"
+                ></circle>
+                <circle
+                  id="t2-dot-tengah"
+                  class="t2-dot"
+                  cx="305"
+                  cy="37"
+                  r="11"
+                  fill="#22C55E"
+                  data-pos="tengah"
+                ></circle>
+                <circle
+                  id="t2-dot-depan"
+                  class="t2-dot"
+                  cx="495"
+                  cy="29"
+                  r="11"
+                  fill="#15803D"
+                  data-pos="depan"
+                ></circle>
+              </svg>
+              <div id="t2-info" class="t2-info">
+                Klik titik pada jalur untuk melihat makna posisinya.
+              </div>
+            </div>
+            <p
+              class="fragment fade-up analogy-conclusion"
+              data-fragment-index="4"
+              style="margin-top: 8px"
+            >
+              Pemimpin yang peka tahu kapan harus maju memberi contoh, kapan
+              ikut di tengah, dan kapan mundur memberi ruang.
+            </p>
+            <aside class="notes">
+              [Menit 25-27] Klik titik pada jalur atau lanjutkan fragment untuk
+              menyorot masing-masing posisi dan semboyannya.
+            </aside>
+          </section>
+        </section>
+
+        <!-- 6. TOPIK 3: Pengertian ↓ Contoh ↓ Analogi -->
+        <section
+          data-stack="Topik 3 dari 7 • Peran dalam Tim"
+          data-topic="true"
+          data-transition="slide"
+        >
+          <section
+            data-topic="t3"
+            data-step="pengertian"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge pengertian">PENGERTIAN</div>
+            <div class="bridge-line">
+              <span class="bridge-label">Dari sebelumnya:</span> Kita sudah tahu
+              posisi pemimpin. Masalahnya, sehebat apa pun posisi kita, kita
+              tidak mungkin kerja sendirian, apalagi kalau isi timnya punya sifat
+              yang sama semua.
+            </div>
+            <h2 data-id="t3-title">Peran dalam Tim</h2>
+            <div data-id="t3-card" class="concept-card">
+              Tim yang efektif membutuhkan
+              <strong>peran yang berbeda dan saling melengkapi</strong>, bukan
+              kumpulan orang dengan kemampuan seragam. Tugas pemimpin adalah
+              mengenali kekuatan tiap anggota dan menempatkannya secara tepat.
+            </div>
+            <div class="key-chips-row">
+              <span data-id="t3-k1" class="key-chip"
+                >Eksekutor target utama</span
+              >
+              <span data-id="t3-k2" class="key-chip"
+                >Penahan tekanan &amp; garis depan</span
+              >
+              <span data-id="t3-k3" class="key-chip"
+                >Penjaga alur &amp; koordinasi</span
+              >
+              <span data-id="t3-k4" class="key-chip"
+                >Pengaman objektif &amp; momentum</span
+              >
+              <span data-id="t3-k5" class="key-chip"
+                >Pembuka informasi &amp; pelindung tim</span
+              >
+            </div>
+            <div class="source-line">Sumber: Belbin (1981).</div>
+            <aside class="notes">
+              [Menit 27-29] Bacakan kalimat penghubung. Jelaskan bahwa
+              keberagaman peran adalah kekuatan tim, bukan hambatan.
+            </aside>
+          </section>
+
+          <section
+            data-topic="t3"
+            data-step="contoh"
+            data-visibility="hidden"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge contoh">CONTOH</div>
+            <h2 data-id="t3-title" class="topic-title-compact">
+              Peran dalam Tim
+            </h2>
+            <div data-id="t3-card" class="concept-ribbon">
+              Tim efektif butuh peran yang berbeda dan seimbang; pemimpin
+              mengenali kekuatan tiap anggota.
+            </div>
+            <div class="example-box">
+              Dalam eksperimen <strong>"Apollo teams"</strong> oleh Meredith
+              Belbin, tim yang diisi seluruhnya oleh individu dengan kecerdasan
+              analitis tertinggi justru sering kalah performa dibandingkan tim
+              yang perannya seimbang, karena anggotanya sibuk berdebat dan
+              enggan mengerjakan tugas koordinasi dasar.
+            </div>
+            <div class="apply-line">
+              <strong>Penerapan di organisasi mahasiswa:</strong> Koordinator
+              acara tidak harus paling mahir desain atau pemrograman, melainkan
+              mampu memadukan rekan yang kuat di konsep, teknis, dan komunikasi.
+            </div>
+            <div class="source-line">Sumber: Belbin (1981).</div>
+            <aside class="notes">
+              [Menit 29-31] [CEK DULU] detail komposisi dan hasil eksperimen
+              "Apollo teams" pada Belbin (1981) bila ingin menjabarkan angka
+              atau durasi simulasi.
+            </aside>
+          </section>
+
+          <section
+            id="slide-t3-analogi"
+            data-topic="t3"
+            data-step="analogi"
+            data-visibility="hidden"
+            class="dark-mode"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#064E3B"
+          >
+            <div class="mode-badge analogi">ANALOGI</div>
+            <h2 data-id="t3-title" class="topic-title-compact">
+              Peran dalam Tim
+            </h2>
+            <table class="analogy-map" style="font-size: 0.6em">
+              <thead class="fragment fade-right" data-fragment-index="0">
+                <tr>
+                  <th>Dalam analogi (Mobile Legends)</th>
+                  <th class="analogy-arrow"></th>
+                  <th>Dalam konsep</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="fragment fade-right" data-fragment-index="0">
+                  <td>
+                    <strong>Gold Laner:</strong> Umumnya diisi oleh Marksman
+                    untuk fokus farming item.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t3-k1" class="key-chip in-table"
+                      >Eksekutor target utama</span
+                    >
+                  </td>
+                </tr>
+                <tr class="fragment fade-right" data-fragment-index="1">
+                  <td>
+                    <strong>EXP Laner:</strong> Umumnya diisi oleh Fighter untuk
+                    berduel dan menjadi frontliner.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t3-k2" class="key-chip in-table"
+                      >Penahan tekanan &amp; garis depan</span
+                    >
+                  </td>
+                </tr>
+                <tr class="fragment fade-right" data-fragment-index="2">
+                  <td>
+                    <strong>Mid Laner:</strong> Umumnya diisi oleh Mage untuk
+                    rotasi cepat dan kontrol area.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t3-k3" class="key-chip in-table"
+                      >Penjaga alur &amp; koordinasi</span
+                    >
+                  </td>
+                </tr>
+                <tr class="fragment fade-right" data-fragment-index="3">
+                  <td>
+                    <strong>Jungler:</strong> Umumnya diisi oleh Assassin atau
+                    Fighter untuk mengamankan monster hutan, Turtle, dan Lord.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t3-k4" class="key-chip in-table"
+                      >Pengaman objektif &amp; momentum</span
+                    >
+                  </td>
+                </tr>
+                <tr class="fragment fade-right" data-fragment-index="4">
+                  <td>
+                    <strong>Roamer:</strong> Umumnya diisi oleh Tank atau
+                    Support untuk membuka peta (vision) dan melindungi hero
+                    core.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t3-k5" class="key-chip in-table"
+                      >Pembuka informasi &amp; pelindung tim</span
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <div
+              id="t3-builder"
+              class="t3-builder fragment fade-up"
+              data-fragment-index="5"
+            >
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                  flex-wrap: wrap;
+                  gap: 8px;
+                "
+              >
+                <span class="mono" style="font-size: 0.46em"
+                  >Susun tim (5 slot):</span
+                >
+                <div style="display: flex; gap: 6px; flex-wrap: wrap">
+                  <button
+                    type="button"
+                    class="w-btn t3-pick"
+                    data-role="Gold Laner"
+                  >
+                    + Gold Laner
+                  </button>
+                  <button
+                    type="button"
+                    class="w-btn t3-pick"
+                    data-role="EXP Laner"
+                  >
+                    + EXP Laner
+                  </button>
+                  <button
+                    type="button"
+                    class="w-btn t3-pick"
+                    data-role="Mid Laner"
+                  >
+                    + Mid Laner
+                  </button>
+                  <button
+                    type="button"
+                    class="w-btn t3-pick"
+                    data-role="Jungler"
+                  >
+                    + Jungler
+                  </button>
+                  <button
+                    type="button"
+                    class="w-btn t3-pick"
+                    data-role="Roamer"
+                  >
+                    + Roamer
+                  </button>
+                  <button type="button" id="t3-reset" class="w-btn">
+                    Reset
+                  </button>
+                </div>
+              </div>
+              <div class="t3-slots">
+                <div class="t3-slot">Kosong</div>
+                <div class="t3-slot">Kosong</div>
+                <div class="t3-slot">Kosong</div>
+                <div class="t3-slot">Kosong</div>
+                <div class="t3-slot">Kosong</div>
+              </div>
+              <div id="t3-status" class="mono" style="font-size: 0.46em">
+                Klik kartu peran untuk mengisi lima slot tim.
+              </div>
+            </div>
+            <p
+              class="fragment fade-up analogy-conclusion mustard"
+              data-fragment-index="6"
+              style="margin-top: 6px"
+            >
+              Tim yang kuat bukan diisi orang-orang yang jago di hal yang sama,
+              melainkan peran yang saling menutup celah.
+            </p>
+            <aside class="notes">
+              [Menit 31-33] Bayangkan satu tim isinya 5 Marksman semua. Mungkin
+              menang di menit awal, tapi siapa yang buka map? Sama kayak
+              panitia, tidak semua harus jago desain atau koding.
+            </aside>
+          </section>
+        </section>
+
+        <!-- 7. TOPIK 4 [BISA DILEWATI]: Pengertian ↓ Contoh ↓ Analogi -->
+        <section
+          data-stack="Topik 4 dari 7 • Tahap Perkembangan Tim"
+          data-topic="true"
+          data-skippable="true"
+          data-transition="slide"
+        >
+          <section
+            id="slide-t4-pengertian"
+            data-topic="t4"
+            data-step="pengertian"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge pengertian">PENGERTIAN</div>
+            <div class="bridge-line">
+              <span class="bridge-label">Dari sebelumnya:</span> Tim sudah
+              lengkap, tapi kenapa minggu kedua malah ribut sendiri? Tenang, itu
+              bukan tanda timmu gagal, ada fase yang memang harus dilewati.
+            </div>
+            <h2 data-id="t4-title">Tahap Perkembangan Tim</h2>
+            <div data-id="t4-card" class="concept-card">
+              Tim berkembang melalui <strong>forming</strong> (saling mengenal),
+              <strong>storming</strong> (muncul gesekan),
+              <strong>norming</strong> (menyepakati cara kerja),
+              <strong>performing</strong> (bekerja efektif), dan
+              <strong>adjourning</strong> (pembubaran). Tahap
+              <em>storming</em> adalah kondisi normal dalam pertumbuhan tim.
+            </div>
+            <div class="key-chips-row">
+              <span data-id="t4-k1" class="key-chip">Forming</span>
+              <span data-id="t4-k2" class="key-chip">Storming</span>
+              <span data-id="t4-k3" class="key-chip">Norming</span>
+              <span data-id="t4-k4" class="key-chip">Performing</span>
+            </div>
+            <div class="source-line">
+              Sumber: Tuckman (1965); Tuckman &amp; Jensen (1977).
+            </div>
+            <aside class="notes">
+              [Menit 33-35] [BISA DILEWATI] Lewati seluruh tumpukan Topik 4
+              dengan satu Panah Kanan jika waktu mepet. Klik label tahap pada
+              kurva untuk melihat fase masing-masing.
+            </aside>
+          </section>
+
+          <section
+            data-topic="t4"
+            data-step="contoh"
+            data-visibility="hidden"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge contoh">CONTOH</div>
+            <h2 data-id="t4-title" class="topic-title-compact">
+              Tahap Perkembangan Tim
+            </h2>
+            <div data-id="t4-card" class="concept-ribbon">
+              Forming → Storming (gesekan normal) → Norming → Performing →
+              Adjourning.
+            </div>
+            <div class="example-box">
+              <strong
+                >Kelompok tugas besar perkuliahan atau tim proyek perangkat
+                lunak:</strong
+              >
+              Pada minggu pertama anggota masih sungkan, minggu kedua mulai
+              berdebat soal pilihan teknologi dan pembagian modul, minggu ketiga
+              menyepakati standar kode, lalu bekerja lancar menjelang tenggat,
+              dan berpisah setelah presentasi akhir.
+            </div>
+            <div class="apply-line">
+              <strong>Penerapan di organisasi mahasiswa:</strong> Saat divisi
+              mulai berdebat pada minggu kedua persiapan acara, pemimpin
+              memfasilitasi kesepakatan aturan kerja agar tim masuk ke tahap
+              <em>norming</em>.
+            </div>
+            <div class="source-line">Ilustrasi</div>
+            <aside class="notes">
+              [Menit 35-37] [BISA DILEWATI] Contoh proyek kuliah sangat dekat
+              dengan keseharian peserta.
+            </aside>
+          </section>
+
+          <section
+            data-topic="t4"
+            data-step="analogi"
+            data-visibility="hidden"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge analogi">ANALOGI</div>
+            <h2 data-id="t4-title" class="topic-title-compact">
+              Tahap Perkembangan Tim
+            </h2>
+            <table class="analogy-map" style="font-size: 0.7em">
+              <thead class="fragment fade-right" data-fragment-index="0">
+                <tr>
+                  <th>Dalam analogi (Hari-hari Makrab)</th>
+                  <th class="analogy-arrow"></th>
+                  <th>Dalam konsep</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="fragment fade-right" data-fragment-index="0">
+                  <td>
+                    Hari pertama sore: peserta masih kikuk dan saling menjaga
+                    sikap.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t4-k1" class="key-chip in-table"
+                      >Forming: saling mengenal</span
+                    >
+                  </td>
+                </tr>
+                <tr class="fragment fade-right" data-fragment-index="1">
+                  <td>
+                    Malam hari: mulai muncul perdebatan soal pembagian tugas dan
+                    jadwal.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t4-k2" class="key-chip in-table"
+                      >Storming: gesekan perbedaan pendapat</span
+                    >
+                  </td>
+                </tr>
+                <tr class="fragment fade-right" data-fragment-index="2">
+                  <td>
+                    Hari kedua pagi: tim menemukan ritme dan memahami peran
+                    masing-masing.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t4-k3" class="key-chip in-table"
+                      >Norming: kesepakatan cara kerja</span
+                    >
+                  </td>
+                </tr>
+                <tr class="fragment fade-right" data-fragment-index="3">
+                  <td>
+                    Hari pelaksanaan: tim bergerak kompak tanpa perlu banyak
+                    instruksi ulang.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t4-k4" class="key-chip in-table"
+                      >Performing: bekerja efektif</span
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <p
+              class="fragment fade-up analogy-conclusion"
+              data-fragment-index="4"
+            >
+              Kalau timmu mulai berdebat, jangan langsung panik, itu tanda kalian
+              sedang naik level menuju cara kerja yang lebih solid.
+            </p>
+            <aside class="notes">
+              [Menit 37-39] [BISA DILEWATI] Munculkan keempat pasangan satu per
+              satu.
+            </aside>
+          </section>
+        </section>
+
+        <!-- 8. TOPIK 5: Pengertian ↓ Contoh ↓ Analogi -->
+        <section
+          data-stack="Topik 5 dari 7 • Pengertian dan Prinsip Delegasi"
+          data-topic="true"
+          data-transition="slide"
+        >
+          <section
+            id="slide-t5-pengertian"
+            data-topic="t5"
+            data-step="pengertian"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge pengertian">PENGERTIAN</div>
+            <div class="bridge-line">
+              <span class="bridge-label">Dari sebelumnya:</span> Setelah tim
+              mulai kompak, saatnya bagi tugas, supaya tidak kejadian lagi satu
+              orang ngerjain semuanya seperti yang kita bahas di awal.
+            </div>
+            <h2 data-id="t5-title">Pengertian dan Prinsip Delegasi</h2>
+            <div data-id="t5-card" class="concept-card">
+              <strong>Delegasi</strong> adalah pemberian tanggung jawab dan
+              wewenang atas suatu tugas kepada orang lain, dengan
+              <strong
+                >tanggung jawab akhir tetap berada pada pemberi tugas</strong
+              >.
+            </div>
+            <div class="t5-widget">
+              <div>
+                <div
+                  class="mono muted"
+                  style="font-size: 0.46em; margin-bottom: 6px"
+                >
+                  KLIK UNSUR DELEGASI:
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    flex-direction: column;
+                    gap: 7px;
+                    align-items: flex-start;
+                  "
+                >
+                  <button
+                    type="button"
+                    class="w-btn t5-chip"
+                    data-id="t5-k1"
+                    data-line="Tugas & wewenang: hubungi 3 narasumber dengan akses surat resmi."
+                  >
+                    + <span data-id="t5-k1">Tugas dan wewenang</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="w-btn t5-chip"
+                    data-id="t5-k2"
+                    data-line="Batas waktu & ekspektasi: daftar konfirmasi masuk paling lambat Jumat pukul 17.00."
+                  >
+                    + <span data-id="t5-k2">Batas waktu dan ekspektasi</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="w-btn t5-chip"
+                    data-id="t5-k3"
+                    data-line="Tindak lanjut: evaluasi perkembangan pada rapat Rabu malam."
+                  >
+                    + <span data-id="t5-k3">Tindak lanjut</span>
+                  </button>
+                </div>
+              </div>
+              <div class="t5-task-card">
+                <div class="mono" style="font-size: 0.75em; opacity: 0.7">
+                  KARTU TUGAS
+                </div>
+                <div style="font-weight: 800; margin-top: 4px">
+                  "Urus pembicara ya"
+                </div>
+                <ul
+                  id="t5-lines"
+                  class="raw-list"
+                  style="font-size: 0.86em; margin-top: 6px"
+                ></ul>
+                <div class="t5-meter">
+                  <div id="t5-meter-fill" class="t5-meter-fill"></div>
+                </div>
+                <div
+                  id="t5-meter-label"
+                  class="mono"
+                  style="font-size: 0.75em; margin-top: 4px"
+                >
+                  Kejelasan delegasi: Kabur
+                </div>
+              </div>
+            </div>
+            <div class="source-line">Sumber: Yukl (2013).</div>
+            <aside class="notes">
+              [Menit 39-41] Tunjuk kalimat "Urus pembicara ya": "Ini kalimat
+              paling berbahaya di organisasi. Sekarang kita klik satu-satu biar
+              kelihatan bedanya kalau dikasih kejelasan."
+            </aside>
+          </section>
+
+          <section
+            data-topic="t5"
+            data-step="contoh"
+            data-visibility="hidden"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge contoh">CONTOH</div>
+            <h2 data-id="t5-title" class="topic-title-compact">
+              Pengertian dan Prinsip Delegasi
+            </h2>
+            <div data-id="t5-card" class="concept-ribbon">
+              Delegasi memberi tanggung jawab dan wewenang dengan tanggung jawab
+              akhir tetap pada pemberi tugas.
+            </div>
+            <div class="example-box">
+              <strong>Kepala desa dan karang taruna:</strong> Kepala desa
+              menyerahkan penyelenggaraan lomba 17 Agustus kepada ketua karang
+              taruna, lengkap dengan alokasi anggaran, wewenang menyusun
+              panitia, tenggat jadwal kegiatan, serta kewajiban laporan
+              pertanggungjawaban setelah acara selesai.
+            </div>
+            <div class="apply-line">
+              <strong>Penerapan di organisasi mahasiswa:</strong> Ketua divisi
+              memberikan panduan pesan, daftar narasumber, akses surat, dan
+              tenggat kepada staf humas, bukan sekadar meminta "urus pembicara".
+            </div>
+            <div class="source-line">Ilustrasi</div>
+            <aside class="notes">
+              [Menit 41-43] Jelaskan bahwa karang taruna bisa bergerak mandiri
+              karena anggaran, wewenang, dan tenggatnya jelas.
+            </aside>
+          </section>
+
+          <section
+            data-topic="t5"
+            data-step="analogi"
+            data-visibility="hidden"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge analogi">ANALOGI</div>
+            <h2 data-id="t5-title" class="topic-title-compact">
+              Pengertian dan Prinsip Delegasi
+            </h2>
+            <div class="split-analogy">
+              <div>
+                <table class="analogy-map" style="font-size: 0.68em">
+                  <thead class="fragment fade-right" data-fragment-index="0">
+                    <tr>
+                      <th>Dalam analogi (Titip Belanja)</th>
+                      <th class="analogy-arrow"></th>
+                      <th>Dalam konsep</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr class="fragment fade-right" data-fragment-index="0">
+                      <td>
+                        Daftar barang, jumlah, dan anggarannya ditulis dengan
+                        jelas.
+                      </td>
+                      <td class="analogy-arrow">→</td>
+                      <td>
+                        <span data-id="t5-k1" class="key-chip in-table"
+                          >Tugas dan wewenang</span
+                        >
+                      </td>
+                    </tr>
+                    <tr class="fragment fade-right" data-fragment-index="1">
+                      <td>
+                        Kapan harus sampai dan batas maksimal harganya
+                        disepakati.
+                      </td>
+                      <td class="analogy-arrow">→</td>
+                      <td>
+                        <span data-id="t5-k2" class="key-chip in-table"
+                          >Batas waktu dan ekspektasi</span
+                        >
+                      </td>
+                    </tr>
+                    <tr class="fragment fade-right" data-fragment-index="2">
+                      <td>
+                        Mengecek barang dan struk saat titipan sudah tiba.
+                      </td>
+                      <td class="analogy-arrow">→</td>
+                      <td>
+                        <span data-id="t5-k3" class="key-chip in-table"
+                          >Tindak lanjut</span
+                        >
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+                <p
+                  class="fragment fade-up analogy-conclusion"
+                  data-fragment-index="4"
+                >
+                  Delegasi yang baik bukan sekadar melempar tugas, tapi
+                  memastikan rekan kita tahu apa yang dikerjakan dan punya
+                  wewenangnya.
+                </p>
+              </div>
+              <div class="meme-box fragment fade-up" data-fragment-index="3">
+                <img
+                  src="assets/memes/distracted-boyfrend.jpg"
+                  alt="Meme godaan mengerjakan sendiri"
+                />
+                <div class="meme-caption">
+                  Pemimpin yang malas menulis deskripsi tugas sering tergoda
+                  mengerjakan semuanya sendiri.
+                </div>
+              </div>
+            </div>
+            <aside class="notes">
+              [Menit 43-45] Setelah tiga pasangan muncul, tampilkan meme di
+              pojok sebagai pengingat ringan mengenai godaan mengerjakan tugas
+              sendiri.
+            </aside>
+          </section>
+        </section>
+
+        <!-- 9. TOPIK 6: Pengertian ↓ Contoh ↓ Analogi -->
+        <section
+          data-stack="Topik 6 dari 7 • Penyelesaian Konflik"
+          data-topic="true"
+          data-transition="slide"
+        >
+          <section
+            data-topic="t6"
+            data-step="pengertian"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge pengertian">PENGERTIAN</div>
+            <div class="bridge-line">
+              <span class="bridge-label">Dari sebelumnya:</span> Tugas sudah
+              dibagi, tapi biasanya di sinilah gesekan mulai muncul: beda
+              pendapat, jadwal bentrok, atau saling tunggu. Nah, bagaimana cara
+              melerainya?
+            </div>
+            <h2 data-id="t6-title">Penyelesaian Konflik</h2>
+            <div data-id="t6-card" class="concept-card">
+              <strong>Konflik</strong> adalah perbedaan kepentingan atau
+              pandangan yang dirasa bertentangan antar pihak dalam tim. Prinsip
+              Fisher &amp; Ury dalam menyelesaikannya:
+            </div>
+            <div class="key-chips-row">
+              <span data-id="t6-k1" class="key-chip"
+                >Pisahkan orang dari masalah</span
+              >
+              <span data-id="t6-k2" class="key-chip"
+                >Fokus pada kepentingan, bukan posisi</span
+              >
+              <span data-id="t6-k3" class="key-chip"
+                >Cari opsi saling menguntungkan</span
+              >
+            </div>
+            <div class="source-line">Sumber: Fisher &amp; Ury (1981).</div>
+            <aside class="notes">
+              [Menit 45-47] Bacakan kalimat penghubung. Bedakan antara "posisi"
+              (tuntutan permukaan) dan "kepentingan" (kebutuhan yang mendasari).
+            </aside>
+          </section>
+
+          <section
+            data-topic="t6"
+            data-step="contoh"
+            data-visibility="hidden"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge contoh">CONTOH</div>
+            <h2 data-id="t6-title" class="topic-title-compact">
+              Penyelesaian Konflik
+            </h2>
+            <div data-id="t6-card" class="concept-ribbon">
+              Konflik diselesaikan dengan memisahkan orang dari masalah,
+              menggali kepentingan, dan mencari opsi saling menguntungkan.
+            </div>
+            <div class="example-box">
+              <strong
+                >Kisah Dua Orang &amp; Satu Buah Jeruk (Fisher &amp;
+                Ury):</strong
+              >
+              Dua orang sama-sama bersikeras meminta satu buah jeruk yang
+              tersisa. Setelah ditanya kebutuhannya, ternyata yang satu hanya
+              butuh kulitnya untuk adonan kue, sedangkan yang lain butuh daging
+              buahnya untuk dibuat jus. Keduanya pun bisa mendapat seluruh yang
+              dibutuhkan.
+            </div>
+            <div class="apply-line">
+              <strong>Penerapan di organisasi mahasiswa:</strong> Saat seksi
+              acara dan konsumsi berbeda pendapat soal jam istirahat, pemimpin
+              mencari kebutuhan kedua seksi lalu menyesuaikan jadwal tanpa
+              saling menyalahkan.
+            </div>
+            <div class="source-line">Sumber: Fisher &amp; Ury (1981).</div>
+            <aside class="notes">
+              [Menit 47-49] Tekankan bagaimana fokus pada kepentingan membuka
+              jalan tengah yang sebelumnya tampak buntu.
+            </aside>
+          </section>
+
+          <section
+            id="slide-t6-analogi"
+            data-topic="t6"
+            data-step="analogi"
+            data-visibility="hidden"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            data-background-color="#FFFFFF"
+          >
+            <div class="mode-badge analogi">ANALOGI</div>
+            <h2 data-id="t6-title" class="topic-title-compact">
+              Penyelesaian Konflik
+            </h2>
+            <table class="analogy-map">
+              <thead class="fragment fade-right" data-fragment-index="0">
+                <tr>
+                  <th>Dalam analogi (Suhu AC Ruang Rapat)</th>
+                  <th class="analogy-arrow"></th>
+                  <th>Dalam konsep</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="fragment fade-right" data-fragment-index="0">
+                  <td>
+                    Satu orang minta AC 18°C, yang lain minta
+                    dimatikan, padahal masalahnya di suhu ruangan, bukan pribadinya.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t6-k1" class="key-chip in-table"
+                      >Pisahkan orang dari masalah</span
+                    >
+                  </td>
+                </tr>
+                <tr class="fragment fade-right" data-fragment-index="1">
+                  <td>
+                    Menggali alasan: yang satu gerah dari luar, yang satu
+                    kedinginan karena duduk tepat di bawah AC.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t6-k2" class="key-chip in-table"
+                      >Fokus pada kepentingan, bukan posisi</span
+                    >
+                  </td>
+                </tr>
+                <tr class="fragment fade-right" data-fragment-index="2">
+                  <td>
+                    Menyetel AC di 23°C dan bertukar tempat duduk agar tidak
+                    terkena hembusan langsung.
+                  </td>
+                  <td class="analogy-arrow">→</td>
+                  <td>
+                    <span data-id="t6-k3" class="key-chip in-table"
+                      >Cari opsi saling menguntungkan</span
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <p
+              class="fragment fade-up analogy-conclusion"
+              data-fragment-index="3"
+            >
+              Saat terjadi konflik, cari dulu alasan di balik tuntutan
+              masing-masing, bukan siapa yang paling keras suaranya.
+            </p>
+            <aside class="notes">
+              [Menit 49-51] Gunakan contoh AC ruang rapat: kalau kita asal
+              memihak satu orang (matikan atau dinginkan maksimal), pasti ada
+              yang tidak nyaman. Di organisasi juga sama: gali kebutuhannya lalu
+              cari jalan tengah.
+            </aside>
+          </section>
+        </section>
+
+        <!-- 10. TOPIK 7 [BISA DILEWATI]: Pengertian ↓ Contoh ↓ Analogi -->
+        <section
+          data-stack="Topik 7 dari 7 • Pemimpin yang Mengutamakan Timnya"
+          data-topic="true"
+          data-skippable="true"
+          data-transition="slide"
+        >
+          <section
+            data-topic="t7"
+            data-step="pengertian"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            class="dark-mode"
+            data-background-color="#064E3B"
+          >
+            <div class="mode-badge pengertian">PENGERTIAN</div>
+            <div class="bridge-line">
+              <span class="bridge-label">Dari sebelumnya:</span> Konflik bisa
+              selesai hari ini, tapi apa yang bikin anggota betah sampai akhir
+              kepanitiaan? Jawabannya sederhana: rasa aman dari pemimpinnya.
+            </div>
+            <h2 data-id="t7-title" class="mustard">
+              Pemimpin yang Mengutamakan Timnya
+            </h2>
+            <div data-id="t7-card" class="concept-card">
+              Pemimpin yang baik lebih dahulu memastikan
+              <strong>timnya merasa aman, dihargai, dan terurus</strong> sebelum
+              memikirkan kenyamanan dirinya sendiri. Simon Sinek menyebut
+              lingkungan penuh rasa saling percaya ini sebagai
+              <strong><em>circle of safety</em></strong
+              >.
+            </div>
+            <div class="key-chips-row">
+              <span data-id="t7-k1" class="key-chip"
+                >Rasa aman (circle of safety)</span
+              >
+              <span data-id="t7-k2" class="key-chip"
+                >Anggota tim fokus berkarya</span
+              >
+              <span data-id="t7-k3" class="key-chip"
+                >Ancaman terhadap rasa aman</span
+              >
+            </div>
+            <div class="source-line">Sumber: Sinek (2014).</div>
+            <aside class="notes">
+              [Menit 51-53] [BISA DILEWATI] Lewati seluruh tumpukan Topik 7
+              dengan satu Panah Kanan jika waktu mepet.
+            </aside>
+          </section>
+
+          <section
+            data-topic="t7"
+            data-step="contoh"
+            data-visibility="hidden"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            class="dark-mode"
+            data-background-color="#064E3B"
+          >
+            <div class="mode-badge contoh">CONTOH</div>
+            <h2 data-id="t7-title" class="topic-title-compact mustard">
+              Pemimpin yang Mengutamakan Timnya
+            </h2>
+            <div data-id="t7-card" class="concept-ribbon">
+              Pemimpin memastikan tim merasa aman dan terurus terlebih dahulu
+              (circle of safety).
+            </div>
+            <div class="example-box">
+              <strong>Tradisi di US Marine Corps:</strong> Dalam budaya makan
+              bersama di lapangan, anggota berpangkat paling rendah mengambil
+              makanan terlebih dahulu, sementara para perwira atau komandan
+              makan paling akhir setelah memastikan seluruh anak buahnya
+              mendapatkan porsi yang layak.
+            </div>
+            <div class="apply-line">
+              <strong>Penerapan di organisasi mahasiswa:</strong> Ketua panitia
+              memastikan seluruh staf sudah mendapat konsumsi dan transportasi
+              pulang sebelum ia meninggalkan lokasi acara.
+            </div>
+            <div class="source-line">Sumber: Sinek (2014).</div>
+            <aside class="notes">
+              [Menit 53-55] [BISA DILEWATI] Jelaskan bahwa kebiasaan sederhana
+              ini membangun loyalitas tim secara alami.
+            </aside>
+          </section>
+
+          <section
+            id="slide-t7-analogi"
+            data-topic="t7"
+            data-step="analogi"
+            data-visibility="hidden"
+            data-auto-animate
+            data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+            data-auto-animate-duration="0.7"
+            class="dark-mode"
+            data-background-color="#064E3B"
+          >
+            <div class="mode-badge analogi">ANALOGI</div>
+            <h2 data-id="t7-title" class="topic-title-compact mustard">
+              Pemimpin yang Mengutamakan Timnya
+            </h2>
+            <div class="t7-house-wrap">
+              <div>
+                <svg
+                  id="t7-svg"
+                  class="t7-house-svg no-roof"
+                  viewBox="0 0 220 175"
+                  style="width: 100%; max-height: 175px"
+                  aria-label="Ilustrasi interaktif atap rumah"
+                >
+                  <line
+                    class="t7-rain t7-rain-out"
+                    x1="35"
+                    y1="10"
+                    x2="31"
+                    y2="34"
+                    stroke="#A7F3D0"
+                    stroke-width="2"
+                  ></line>
+                  <line
+                    class="t7-rain t7-rain-out"
+                    x1="75"
+                    y1="6"
+                    x2="71"
+                    y2="28"
+                    stroke="#A7F3D0"
+                    stroke-width="2"
+                  ></line>
+                  <line
+                    class="t7-rain t7-rain-out"
+                    x1="145"
+                    y1="6"
+                    x2="141"
+                    y2="28"
+                    stroke="#A7F3D0"
+                    stroke-width="2"
+                  ></line>
+                  <line
+                    class="t7-rain t7-rain-out"
+                    x1="185"
+                    y1="10"
+                    x2="181"
+                    y2="34"
+                    stroke="#A7F3D0"
+                    stroke-width="2"
+                  ></line>
+                  <polygon
+                    id="t7-roof"
+                    class="t7-roof"
+                    points="20,74 110,24 200,74"
+                    fill="#4ADE80"
+                    stroke="#FFFFFF"
+                    stroke-width="2"
+                  ></polygon>
+                  <rect
+                    x="40"
+                    y="74"
+                    width="140"
+                    height="82"
+                    fill="#065F46"
+                    stroke="#FFFFFF"
+                    stroke-width="2"
+                  ></rect>
+                  <line
+                    class="t7-rain t7-rain-in"
+                    x1="95"
+                    y1="78"
+                    x2="91"
+                    y2="122"
+                    stroke="#FCA5A5"
+                    stroke-width="2.5"
+                  ></line>
+                  <line
+                    class="t7-rain t7-rain-in"
+                    x1="125"
+                    y1="78"
+                    x2="121"
+                    y2="122"
+                    stroke="#FCA5A5"
+                    stroke-width="2.5"
+                  ></line>
+                  <circle
+                    class="t7-occupant"
+                    cx="80"
+                    cy="134"
+                    r="9"
+                    fill="#FFFFFF"
+                  ></circle>
+                  <circle
+                    class="t7-occupant"
+                    cx="110"
+                    cy="134"
+                    r="9"
+                    fill="#FFFFFF"
+                  ></circle>
+                  <circle
+                    class="t7-occupant"
+                    cx="140"
+                    cy="134"
+                    r="9"
+                    fill="#FFFFFF"
+                  ></circle>
+                </svg>
+                <div id="t7-status" class="t7-status">
+                  Tekan Spasi atau ↓ untuk melihat peran atap pelindung.
+                </div>
+              </div>
+              <div>
+                <table
+                  class="analogy-map"
+                  style="font-size: 0.66em; margin-top: 0"
+                >
+                  <thead class="fragment fade-right" data-fragment-index="0">
+                    <tr>
+                      <th>Dalam analogi (Atap Rumah)</th>
+                      <th class="analogy-arrow"></th>
+                      <th>Dalam konsep</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr
+                      class="fragment fade-right"
+                      data-fragment-index="0"
+                      data-t7-stage="intact"
+                    >
+                      <td>
+                        Atap rumah yang kokoh menaungi seluruh bagian dalam.
+                      </td>
+                      <td class="analogy-arrow">→</td>
+                      <td>
+                        <span data-id="t7-k1" class="key-chip in-table"
+                          >Rasa aman (circle of safety)</span
+                        >
+                      </td>
+                    </tr>
+                    <tr
+                      class="fragment fade-right"
+                      data-fragment-index="1"
+                      data-t7-stage="rain"
+                    >
+                      <td>
+                        Penghuni rumah beraktivitas dengan tenang di dalam.
+                      </td>
+                      <td class="analogy-arrow">→</td>
+                      <td>
+                        <span data-id="t7-k2" class="key-chip in-table"
+                          >Anggota tim fokus berkarya</span
+                        >
+                      </td>
+                    </tr>
+                    <tr
+                      class="fragment fade-right"
+                      data-fragment-index="2"
+                      data-t7-stage="leaky"
+                    >
+                      <td>Kebocoran pada atap saat hujan turun.</td>
+                      <td class="analogy-arrow">→</td>
+                      <td>
+                        <span data-id="t7-k3" class="key-chip in-table"
+                          >Ancaman terhadap rasa aman</span
+                        >
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+                <p
+                  class="fragment fade-up analogy-conclusion mustard"
+                  data-fragment-index="3"
+                  data-t7-stage="intact"
+                  style="margin-top: 8px"
+                >
+                  Ketika pemimpin menjaga timnya dari rasa takut dan salah
+                  paham, anggota akan berjuang menjaga acara itu sebaik mungkin.
+                </p>
+              </div>
+            </div>
+            <aside class="notes">
+              [Menit 55-57] [BISA DILEWATI] Klik tombol atau atap rumah untuk
+              membandingkan kondisi atap bocor dan atap utuh.
+            </aside>
+          </section>
+        </section>
+
+        <!-- 11. STUDI KASUS ↓ JEDA SEBELUM EVALUASI -->
+        <section data-stack="Studi Kasus & Jeda" data-transition="slide">
+          <section
+            id="slide-case"
+            data-transition="fade"
+            data-background-color="#FFFFFF"
+          >
+            <div class="bridge-line">
+              <span class="bridge-label">Dari sebelumnya:</span> Teorinya sudah
+              lengkap. Sekarang bayangkan besok kalian jadi ketua panitia dan
+              kejadian ini benar-benar menimpa acara kita.
+            </div>
+            <h2>Studi Kasus: Sponsor Utama Mengundurkan Diri H-1</h2>
+            <div class="split-even" style="margin-top: 10px">
+              <div>
+                <p style="font-size: 0.78em; margin-bottom: 10px">
+                  Satu hari sebelum acara, sponsor utama membatalkan dukungan
+                  dana. Sebagai ketua panitia, langkah apa yang Anda pilih?
+                </p>
+                <div class="option-row case-option" data-case="A">
+                  <span class="option-key">A</span> Menutup kekurangan dana
+                  secara diam-diam dengan uang pribadi.
+                </div>
+                <div class="option-row case-option" data-case="B">
+                  <span class="option-key">B</span> Menyampaikan kondisi secara
+                  terbuka kepada pengurus inti dan memangkas pos non-krusial
+                  bersama.
+                </div>
+                <div class="option-row case-option" data-case="C">
+                  <span class="option-key">C</span> Membatalkan seluruh
+                  rangkaian acara secara sepihak.
+                </div>
+                <div id="case-consequence" class="case-consequence">
+                  Klik salah satu opsi untuk melihat konsekuensinya.
+                </div>
+              </div>
+              <div
+                class="fragment fade-up"
+                style="border-left: 4px solid var(--coral); padding-left: 20px"
+              >
+                <p
+                  class="mono coral"
+                  style="
+                    font-size: 0.56em;
+                    font-weight: 800;
+                    margin-bottom: 8px;
+                  "
+                >
+                  PEMBAHASAN KONSEPTUAL
+                </p>
+                <p style="font-size: 0.78em">
+                  <strong>Opsi B paling tepat</strong> karena menerapkan tiga
+                  prinsip sekaligus:
+                </p>
+                <ul class="raw-list" style="font-size: 0.74em; margin-top: 8px">
+                  <li>
+                    <strong>Mengutamakan tim:</strong> menjaga keterbukaan dan
+                    rasa aman agar beban tidak dipikul diam-diam.
+                  </li>
+                  <li>
+                    <strong>Penyelesaian konflik:</strong> fokus pada
+                    kepentingan utama (acara tetap berjalan) saat anggaran
+                    berbenturan.
+                  </li>
+                  <li>
+                    <strong>Delegasi:</strong> membagi penyesuaian teknis
+                    anggaran ke koordinator divisi terkait.
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <aside class="notes">
+              [Menit 57-60] Hubungkan lagi ke T5 &amp; T7: "Lihat, kalau di awal
+              kita bahas soal 'satu orang ngerjain semuanya', Opsi A itu persis
+              jebakannya: kelihatan heroik, padahal merusak tim."
+            </aside>
+          </section>
+
+          <section
+            class="center-slide"
+            data-transition="fade"
+            data-background-color="#FFFFFF"
+          >
+            <h2>Jeda Sebelum Kuis Dadakan</h2>
+            <p
+              class="muted"
+              style="
+                font-size: 0.84em;
+                max-width: 700px;
+                margin: 10px auto 24px auto;
+              "
+            >
+              Tarik napas dulu sebelum masuk ke lima soal kuis pemanasan.
+            </p>
+            <div style="max-width: 500px; margin: 0 auto">
+              <img
+                src="assets/memes/bengong.jpg"
+                alt="Ilustrasi jeda sebelum evaluasi"
+              />
+              <div class="meme-caption">
+                POV: Ga ngerti kalo bakal ada Kuis nya.
+              </div>
+            </div>
+            <aside class="notes">
+              [Menit 60-61] Jeda singkat sebelum masuk ke Kuis dadakan.
+            </aside>
+          </section>
+        </section>
+
+        <!-- 12. KUIS DADAKAN: Pembuka ↓ Soal 1..5 -->
+        <section data-stack="Kuis Dadakan" data-transition="slide">
+          <section
+            class="dark-mode center-slide"
+            data-transition="fade"
+            data-background-color="#064E3B"
+          >
+            <h1 class="display-xl mustard" style="margin-top: 24px">
+              Kuis Dadakan
+            </h1>
+            <p style="margin-top: 20px; font-size: 0.92em">
+              Jawab seluruh soal secara berkelompok. koreksi dan pembahasan
+              dilakukan langsung oleh pemateri setelah sesi soal selesai.
+            </p>
+            <aside class="notes">
+              [Menit 61-62] Jelaskan instruksi evaluasi mandiri: peserta
+              menjawab tanpa melihat catatan, lalu pemateri mengoreksi secara
+              lisan.
+            </aside>
+          </section>
+
+          <section
+            class="dark-mode"
+            data-transition="fade"
+            data-background-color="#064E3B"
+          >
+            <h2 class="mustard" style="font-size: 1.15em; margin-bottom: 20px">
+              Soal 1: Pilihan Ganda
+            </h2>
+            <p
+              style="
+                font-size: 0.88em;
+                line-height: 1.48;
+                margin-bottom: 18px;
+                max-width: 960px;
+              "
+            >
+              Di sebuah RT, ketua RT yang baru dilantik mengumumkan kerja bakti,
+              tetapi warga baru bergerak setelah Pak Slamet, sesepuh yang
+              dihormati dan tidak memiliki jabatan, ikut turun tangan.
+              Pernyataan yang paling tepat adalah:
+            </p>
+            <div class="option-row">
+              <span class="option-key">A.</span> Ketua RT memiliki pengaruh, Pak
+              Slamet memiliki wewenang.
+            </div>
+            <div class="option-row">
+              <span class="option-key">B.</span> Ketua RT memiliki wewenang, Pak
+              Slamet memiliki pengaruh.
+            </div>
+            <div class="option-row">
+              <span class="option-key">C.</span> Keduanya hanya memiliki
+              wewenang.
+            </div>
+            <div class="option-row">
+              <span class="option-key">D.</span> Keduanya hanya memiliki
+              pengaruh.
+            </div>
+            <aside class="notes">
+              [Menit 62-63] Minta peserta menuliskan jawabannya secara mandiri.
+            </aside>
+          </section>
+
+          <section
+            class="dark-mode"
+            data-transition="fade"
+            data-background-color="#064E3B"
+          >
+            <h2 class="mustard" style="font-size: 1.15em; margin-bottom: 20px">
+              Soal 2: Uraian Singkat
+            </h2>
+            <p
+              style="
+                font-size: 1.04em;
+                line-height: 1.5;
+                border-left: 4px solid var(--mustard);
+                padding-left: 20px;
+                max-width: 960px;
+              "
+            >
+              Sebuah tim proyek baru berjalan dua minggu dan anggotanya mulai
+              sering berdebat soal pembagian tugas. Pada tahap perkembangan tim
+              apa mereka berada, dan satu langkah apa yang tepat dilakukan
+              pemimpin?
+            </p>
+            <aside class="notes">
+              [Menit 63-64] Beri waktu peserta merumuskan tahap dan satu langkah
+              konkretnya.
+            </aside>
+          </section>
+
+          <section
+            class="dark-mode"
+            data-transition="fade"
+            data-background-color="#064E3B"
+          >
+            <h2 class="mustard" style="font-size: 1.15em; margin-bottom: 20px">
+              Soal 3: Benar atau Salah
+            </h2>
+            <p
+              style="
+                font-size: 1.04em;
+                line-height: 1.5;
+                border-left: 4px solid var(--coral);
+                padding-left: 20px;
+                max-width: 960px;
+              "
+            >
+              Benar atau salah, lalu jelaskan: "Jika tugas yang didelegasikan
+              gagal karena arahan kurang jelas, tanggung jawab sepenuhnya berada
+              pada penerima tugas."
+            </p>
+            <aside class="notes">
+              [Menit 64-65] Ingatkan peserta untuk menuliskan alasan singkatnya.
+            </aside>
+          </section>
+
+          <section
+            class="dark-mode"
+            data-transition="fade"
+            data-background-color="#064E3B"
+          >
+            <h2 class="mustard" style="font-size: 1.15em; margin-bottom: 20px">
+              Soal 4: Pilihan Ganda
+            </h2>
+            <p
+              style="
+                font-size: 0.92em;
+                line-height: 1.5;
+                margin-bottom: 20px;
+                max-width: 960px;
+              "
+            >
+              Seorang pelatih membiarkan pemain muda menentukan strategi di
+              babak kedua dan hanya mengawasi dari pinggir lapangan. Semboyan Ki
+              Hajar Dewantara yang paling sesuai adalah:
+            </p>
+            <div class="option-row">
+              <span class="option-key">A.</span> Ing ngarsa sung tuladha
+            </div>
+            <div class="option-row">
+              <span class="option-key">B.</span> Ing madya mangun karsa
+            </div>
+            <div class="option-row">
+              <span class="option-key">C.</span> Tut wuri handayani
+            </div>
+            <div class="option-row">
+              <span class="option-key">D.</span> Bukan ketiganya
+            </div>
+            <aside class="notes">
+              [Menit 65-66] Minta peserta memilih jawaban yang paling tepat.
+            </aside>
+          </section>
+
+          <section
+            class="dark-mode"
+            data-transition="fade"
+            data-background-color="#064E3B"
+          >
+            <h2 class="mustard" style="font-size: 1.15em; margin-bottom: 20px">
+              Soal 5: Penerapan Konsep
+            </h2>
+            <p
+              style="
+                font-size: 1em;
+                line-height: 1.5;
+                border-left: 4px solid var(--mustard);
+                padding-left: 20px;
+                max-width: 960px;
+              "
+            >
+              Divisi A dan Divisi B sama-sama meminta ruangan yang sama pada
+              Sabtu pagi, A untuk rapat dan B untuk latihan. Jelaskan perbedaan
+              antara posisi dan kepentingan menurut Fisher &amp; Ury, lalu
+              terapkan pada kasus ini.
+            </p>
+            <aside class="notes">
+              [Menit 66-67] Setelah selesai, koreksi dan bahas kelima jawaban
+              peserta secara lisan sebelum masuk ke bagian penutup.
+            </aside>
+          </section>
+        </section>
+
+        <!-- 13. PENUTUP: Tiga Kebiasaan ↓ Kalimat Penutup ↓ Referensi ↓ Kontak -->
+        <section data-stack="Penutup" data-transition="slide">
+          <section data-transition="fade" data-background-color="#FFFFFF">
+            <h2>Tiga Kebiasaan Kecil yang Dapat Diterapkan Besok</h2>
+            <ul class="raw-list" style="margin-top: 24px">
+              <li class="fragment fade-up">
+                <strong>1. Hadir lebih awal</strong> sebelum rapat
+                dimulai, ini teladan paling sederhana tanpa perlu banyak bicara.
+              </li>
+              <li class="fragment fade-up">
+                <strong>2. Tanya kendala dulu</strong> sebelum menilai hasil
+                kerja rekan yang terlihat lambat.
+              </li>
+              <li class="fragment fade-up">
+                <strong>3. Ucapkan terima kasih yang spesifik</strong>, bukan
+                cuma 'makasih ya', tapi sebutkan bagian mana yang membantu tim.
+              </li>
+            </ul>
+            <aside class="notes">
+              [Menit 67-68] Ajak peserta memilih satu kebiasaan yang paling
+              mudah dimulai besok di lingkungan organisasi.
+            </aside>
+          </section>
+
+          <section data-transition="fade" data-background-color="#FFFFFF">
+            <h2 style="margin-bottom: 10px">Prinsip Pemimpin menurut Bambang Wuryanto / Bambang Pacul</h2>
+            <blockquote class="pacul-quote">
+              "Menjadi pemimpin itu harus bisa <strong>ngayomi</strong> (memberi rasa aman), <strong>ngayemi</strong> (memberi rasa nyaman), <strong>ngayani</strong> (menguatkan). Pemimpin tidak boleh punya sifat <strong>adigang</strong> (menunjukkan larinya paling cepat), <strong>adigung</strong> (menunjukkan kekuatannya), <strong>adiguna</strong> (kata-katanya menyakitkan dan menakutkan)."
+            </blockquote>
+            <div class="pacul-grid">
+              <div class="pacul-card do">
+                <div class="pacul-card-title">Harus Dimiliki</div>
+                <ul>
+                  <li><strong>Ngayomi</strong>: memberi rasa aman</li>
+                  <li><strong>Ngayemi</strong>: memberi rasa nyaman</li>
+                  <li><strong>Ngayani</strong>: menguatkan</li>
+                </ul>
+              </div>
+              <div class="pacul-card dont">
+                <div class="pacul-card-title">Harus Dihindari</div>
+                <ul>
+                  <li><strong>Adigang</strong>: menunjukkan larinya paling cepat</li>
+                  <li><strong>Adigung</strong>: menunjukkan kekuatannya</li>
+                  <li><strong>Adiguna</strong>: kata-katanya menyakitkan dan menakutkan</li>
+                </ul>
+              </div>
+            </div>
+            <aside class="notes">
+              [Menit 68] Tutup refleksi dengan petuah kepemimpinan dari Bambang Pacul yang merangkum sikap menjaga tim dan menjauhi kesombongan.
+            </aside>
+          </section>
+
+          <section
+            class="center-slide"
+            data-confetti="true"
+            data-transition="fade"
+            data-background-color="#FFFFFF"
+          >
+            <h2
+              class="display-xl"
+              style="
+                margin-top: 44px;
+                max-width: 960px;
+                margin-left: auto;
+                margin-right: auto;
+              "
+            >
+              Kepemimpinan tidak dimulai dari jabatan, melainkan dari kesediaan
+              untuk bergerak dan menjaga tim.
+            </h2>
+            <p
+              class="coral"
+              style="font-size: 1.04em; font-weight: 700; margin-top: 26px"
+            >
+              Mulailah dari langkah kecil bersama rekan di sebelah Anda.
+            </p>
+            <aside class="notes">
+              [Menit 68-69] Confetti muncul otomatis di slide ini. Berikan jeda
+              singkat setelah kalimat penutup.
+            </aside>
+          </section>
+
+          <section data-transition="fade" data-background-color="#FFFFFF">
+            <h2>Referensi</h2>
+            <ul class="ref-list">
+              <li>
+                Belbin, R. M. (1981).
+                <em>Management Teams: Why They Succeed or Fail</em>. Heinemann.
+              </li>
+              <li>
+                Dewantara, K. H. (1977).
+                <em>Karya Ki Hajar Dewantara, Bagian Pertama: Pendidikan</em>.
+                Majelis Luhur Persatuan Tamansiswa.
+              </li>
+              <li>
+                Fisher, R., &amp; Ury, W. (1981). <em>Getting to Yes</em>.
+                Houghton Mifflin.
+              </li>
+              <li>
+                French, J. R. P., &amp; Raven, B. (1959). The bases of social
+                power. Dalam D. Cartwright (Ed.),
+                <em>Studies in Social Power</em>. University of Michigan.
+              </li>
+              <li>
+                Northouse, P. G. (2021).
+                <em>Leadership: Theory and Practice</em> (9th ed.). SAGE.
+              </li>
+              <li>
+                Sinek, S. (2014). <em>Leaders Eat Last</em>. Portfolio/Penguin.
+              </li>
+              <li>
+                Tuckman, B. W. (1965). Developmental sequence in small groups.
+                <em>Psychological Bulletin</em>, 63(6), 384–399.
+              </li>
+              <li>
+                Tuckman, B. W., &amp; Jensen, M. A. C. (1977). Stages of
+                small-group development revisited.
+                <em>Group &amp; Organization Studies</em>, 2(4), 419–427.
+              </li>
+              <li>
+                Yukl, G. (2013). <em>Leadership in Organizations</em> (8th ed.).
+                Pearson.
+              </li>
+            </ul>
+            <aside class="notes">
+              [Menit 69] Tampilkan daftar pustaka resmi bagi peserta yang ingin
+              membaca lebih lanjut.
+            </aside>
+          </section>
+
+          <section data-transition="fade" data-background-color="#FFFFFF">
+            <div class="split-closing">
+              <div>
+                <h2 style="margin-bottom: 6px">Terima Kasih</h2>
+                <p class="muted" style="font-size: 0.72em; margin-bottom: 20px">
+                  Akhmad Ikbal Khoir · Ex-Lead UKM Pengembangan Komputer
+                </p>
+                <div class="closing-links">
+                  <a
+                    class="closing-link-card"
+                    href="https://instagram.com/ahmdikball"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="closing-link-icon" aria-hidden="true">
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="18"
+                        height="18"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <rect
+                          x="2"
+                          y="2"
+                          width="20"
+                          height="20"
+                          rx="5"
+                          ry="5"
+                        ></rect>
+                        <path
+                          d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                        ></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                      </svg>
+                    </span>
+                    <span>
+                      <strong>Instagram</strong>
+                      <small>@ahmdikball</small>
+                    </span>
+                  </a>
+                  <a
+                    class="closing-link-card"
+                    href="https://linkedin.com/in/akhmadikbalkhoir"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="closing-link-icon" aria-hidden="true">
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="18"
+                        height="18"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                        ></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                      </svg>
+                    </span>
+                    <span>
+                      <strong>LinkedIn</strong>
+                      <small>linkedin.com/in/akhmadikbalkhoir</small>
+                    </span>
+                  </a>
+                  <a
+                    class="closing-link-card"
+                    href="https://github.com/ikballbae"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="closing-link-icon" aria-hidden="true">
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="18"
+                        height="18"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                        ></path>
+                      </svg>
+                    </span>
+                    <span>
+                      <strong>GitHub</strong>
+                      <small>github.com/ikballbae</small>
+                    </span>
+                  </a>
+                </div>
+              </div>
+              <div class="closing-qr-panel">
+                <div
+                  id="portfolio-qr"
+                  class="closing-qr-box"
+                  data-qr-url="https://akhmadikbal.web.id"
+                  aria-label="QR Code Portfolio"
+                ></div>
+                <div class="closing-qr-meta">
+                  <strong>Portfolio</strong>
+                  <span>akhmadikbal.web.id</span>
+                </div>
+              </div>
+            </div>
+            <aside class="notes">
+              [Menit 69-70] Tutup sesi dengan sesi tanya jawab singkat atau
+              dokumentasi bersama. (Tekan E jika ingin menampilkan catatan
+              tambahan di akhir acara).
+            </aside>
+          </section>
+        </section>
+      </div>
+    </div>
+
+    <!-- Reveal.js & Plugins (pinned versions) -->
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+    <script src="assets/js/presentation.js"></script>
+  </body>
+</html>

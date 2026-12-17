@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440">
+  <rect width="720" height="440" rx="14" fill="#FAF7F2"/>
+  <rect x="14" y="14" width="692" height="412" rx="10" fill="none" stroke="#14213D" stroke-width="3" stroke-dasharray="12 8"/>
+  <rect x="34" y="34" width="210" height="32" rx="6" fill="#14213D"/>
+  <text x="48" y="55" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF" letter-spacing="1">PLACEHOLDER MEME</text>
+  <text x="360" y="195" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="800" fill="#14213D">MEME TEMPLATE: DISTRACTED BOYFRIEND</text>
+  <text x="360" y="235" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" fill="#475569">Cowok menoleh ke cewek lain, pacar melotot</text>
+  <text x="360" y="375" text-anchor="middle" font-family="monospace" font-size="14" fill="#475569">Ganti file: assets/memes/05-distracted-boyfriend.svg</text>
+</svg>
